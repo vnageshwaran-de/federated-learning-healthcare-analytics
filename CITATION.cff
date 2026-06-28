@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying book chapter."
+title: "fl-healthcare-analytics: Reproducible federated-learning experiments for privacy-preserving healthcare analytics"
+authors:
+  - family-names: Nageshwaran
+    given-names: Vinoth
+    email: vnageshwaran@gmail.com
+license: MIT
+date-released: 2026-06-28
+keywords:
+  - federated learning
+  - differential privacy
+  - healthcare analytics
+  - privacy-preserving machine learning
+  - reproducible research
+references:
+  - type: generic
+    title: "Federated Learning for Privacy-Preserving Healthcare Analytics: Architecture, Aggregation, and Deployment"
+    authors:
+      - family-names: Nageshwaran
+        given-names: Vinoth
+    notes: "Book chapter (in press). Update with final publication details and DOI on acceptance."
